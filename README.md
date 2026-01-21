@@ -1,16 +1,33 @@
 ## Hi there 👋
+# 👋 Hi, I'm Lara Castro Alves
 
-<!--
-**lcastroalves/lcastroalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+💻 Main interest in programming and software development
 
-Here are some ideas to get you started:
+I am a Computer Science student focused on building a strong foundation
+in programming, logic, and software development. I am currently gaining
+hands-on experience through academic and personal projects and seeking
+an **internship opportunity** to further develop my technical skills and
+participate in real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Project
+📱 **Alexandria Virtual – Android**  
+Digital library application featuring book lending, study cabin
+reservation, notifications, and an integrated chatbot.
+Built with Kotlin and Firebase.
+
+---
+
+## 🛠️ Tech Stack
+- Kotlin | Android Studio
+- Firebase (Authentication, Firestore, Storage)
+- Git & GitHub
+- Programming logic and software development
+
+---
+
+## 🎯 Goal
+Seeking an **internship opportunity** to grow as a software developer,
+contribute to real projects, and continue improving my programming skills.
